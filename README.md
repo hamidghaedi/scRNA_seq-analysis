@@ -323,6 +323,7 @@ save(merged_seurat, file="~/scRNA/merged_filtered_seurat.RData")
 
 #
 ```
+You can download the [merged_filtered_seurat.RData](https://drive.google.com/file/d/1rdFVSWkfFbnGFxnyHynWTsHHKKfUA95f/) and continue with the remaining steps from here.
 
 #### Cell counts per sample
 
